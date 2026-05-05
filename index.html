@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio focused on front-end engineering, React, TypeScript, Redux, Storybook, reusable UI components, dashboards, Grafana-style visualizations, REST APIs, Cucumber, Jest, performance, accessibility, and CI/CD."
+    />
+    <title>Dev Kumar | Front-End Systems Engineering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grid-backdrop" aria-hidden="true"></div>
+    <div class="signal-field" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>Dev Kumar</span>
+        </a>
+        <div class="nav-links" aria-label="Primary navigation">
+          <a href="#systems">Systems</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </div>
+        <a class="nav-action" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="section-inner hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">React / TypeScript / Redux / Storybook / dashboards</p>
+            <h1>
+              I build interface systems that stay
+              <span id="dynamicText" class="dynamic-text">fast under real usage.</span>
+            </h1>
+            <p class="hero-lede">
+              Senior front-end engineer building performant React and TypeScript applications, reusable component
+              libraries, dashboard visualizations, REST/OpenAPI integrations, and tested UI flows. I like the craft of
+              making complex data easy to scan, accessible to use, and stable enough for teams to keep extending.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">View Projects</a>
+              <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            </div>
+          </div>
+
+          <div class="ui-console reveal" aria-label="Front-end engineering console">
+            <div class="console-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="console-body">
+              <div class="console-row active">
+                <span>ui</span>
+                <strong>React, TypeScript, reusable widgets, custom tables</strong>
+              </div>
+              <div class="console-row">
+                <span>state</span>
+                <strong>Redux, Redux-Saga, async flows, memoized views</strong>
+              </div>
+              <div class="console-row">
+                <span>data</span>
+                <strong>REST APIs, Swagger, Postman, Mirage JS mocks</strong>
+              </div>
+              <div class="console-row">
+                <span>quality</span>
+                <strong>Storybook, Jest, Cucumber, React Testing Library</strong>
+              </div>
+              <div class="console-row">
+                <span>ops</span>
+                <strong>Grafana-style dashboards, CI/CD, accessibility, NFRs</strong>
+              </div>
+            </div>
+            <div class="quality-panel">
+              <span>interface confidence</span>
+              <div class="meter"><i></i></div>
+              <strong>component states documented, flows tested, render path measured</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-band" aria-label="Impact highlights">
+        <div class="metric">
+          <strong>30%</strong>
+          <span>page load reduction</span>
+        </div>
+        <div class="metric">
+          <strong>500K+</strong>
+          <span>monthly user requests</span>
+        </div>
+        <div class="metric">
+          <strong>45%</strong>
+          <span>production defects reduced</span>
+        </div>
+        <div class="metric">
+          <strong>40K+</strong>
+          <span>enterprise users supported</span>
+        </div>
+      </section>
+
+      <section id="systems" class="section systems-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Front-end architecture habit</p>
+            <h2>Component systems, API contracts, and observability in one UI loop</h2>
+            <p>
+              The front-end work I keep choosing sits where product intent meets real behavior. A good interface has
+              strong component contracts, predictable state, API mocks that unblock teams, tests that express user
+              outcomes, and dashboards that show whether the experience is healthy.
+            </p>
+          </div>
+
+          <div class="diagram-panel reveal">
+            <svg class="ui-diagram" viewBox="0 0 1180 590" role="img" aria-labelledby="diagramTitle diagramDesc">
+              <title id="diagramTitle">Front-end delivery architecture</title>
+              <desc id="diagramDesc">
+                Diagram showing design intent flowing through reusable components, state management, API contracts,
+                dashboard visualization, test gates, accessibility, and production observability.
+              </desc>
+              <defs>
+                <linearGradient id="uiFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#2dd4bf" />
+                  <stop offset="38%" stop-color="#f6c85f" />
+                  <stop offset="72%" stop-color="#7aa7ff" />
+                  <stop offset="100%" stop-color="#ff7b92" />
+                </linearGradient>
+                <filter id="softGlow">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path class="flow-line" d="M202 176 C300 116, 420 130, 508 202" />
+              <path class="flow-line" d="M528 242 C594 318, 708 320, 790 254" />
+              <path class="flow-line" d="M812 222 C880 170, 964 178, 1032 232" />
+              <path class="branch-line blue" d="M388 326 C466 436, 604 478, 742 426" />
+              <path class="branch-line pink" d="M640 392 C744 486, 900 462, 1002 370" />
+              <path class="branch-line green" d="M578 166 C660 90, 798 94, 892 158" />
+
+              <g class="node cyan" transform="translate(58 116)">
+                <rect width="178" height="132" rx="8" />
+                <text x="89" y="50" text-anchor="middle">Product intent</text>
+                <text x="89" y="84" text-anchor="middle">UX | stories</text>
+              </g>
+
+              <g class="node yellow" transform="translate(414 136)">
+                <rect width="226" height="142" rx="8" />
+                <text x="113" y="52" text-anchor="middle">Component library</text>
+                <text x="113" y="86" text-anchor="middle">Storybook | TS</text>
+              </g>
+
+              <g class="node green" transform="translate(760 176)">
+                <rect width="224" height="142" rx="8" />
+                <text x="112" y="52" text-anchor="middle">State and API</text>
+                <text x="112" y="86" text-anchor="middle">Redux | REST</text>
+              </g>
+
+              <g class="node pink" transform="translate(922 296)">
+                <rect width="210" height="126" rx="8" />
+                <text x="105" y="48" text-anchor="middle">Dashboards</text>
+                <text x="105" y="80" text-anchor="middle">charts | tables</text>
+              </g>
+
+              <g class="node blue" transform="translate(172 306)">
+                <rect width="226" height="136" rx="8" />
+                <text x="113" y="50" text-anchor="middle">Quality gate</text>
+                <text x="113" y="84" text-anchor="middle">Jest | BDD</text>
+              </g>
+
+              <g class="node teal" transform="translate(514 398)">
+                <rect width="236" height="128" rx="8" />
+                <text x="118" y="48" text-anchor="middle">Runtime feedback</text>
+                <text x="118" y="80" text-anchor="middle">perf | accessibility</text>
+              </g>
+
+              <g class="node violet" transform="translate(700 74)">
+                <rect width="216" height="112" rx="8" />
+                <text x="108" y="44" text-anchor="middle">Collaboration</text>
+                <text x="108" y="74" text-anchor="middle">PO | architects</text>
+              </g>
+
+              <g class="note" transform="translate(52 476)">
+                <rect width="394" height="92" rx="8" />
+                <text class="note-title" x="24" y="33">WORK I KEEP CHOOSING</text>
+                <text class="note-line" x="24" y="61">make interfaces readable under pressure</text>
+              </g>
+
+              <g class="trace" transform="translate(800 458)">
+                <rect width="306" height="86" rx="8" />
+                <text class="trace-title" x="22" y="34">prototype - test - measure</text>
+                <text class="trace-line" x="22" y="61">every state becomes easier to trust</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="craft-grid">
+            <article class="craft-card reveal">
+              <span class="craft-index">01</span>
+              <h3>Document the state</h3>
+              <p>
+                I like component libraries that show loading, empty, error, dense-table, and responsive states before
+                they surprise users in production.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">02</span>
+              <h3>Measure the path</h3>
+              <p>
+                Performance work is a product feature: split bundles, lazy load expensive views, memoize carefully, and
+                instrument the interface so slow paths become visible.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">03</span>
+              <h3>Build with the team</h3>
+              <p>
+                The best UI systems come from tight loops with backend engineers, architects, POs, testers, and designers
+                where examples become shared language.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Professional experience</p>
+            <h2>React dashboards, component libraries, API integration, testing, and Agile delivery</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Mar 2025 - Present</span>
+                <strong>Sprouts AI</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer (Frontend / Full-Stack)</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Designed, developed, deployed, and maintained intuitive and performant React + TypeScript UI for
+                    AI-driven recruiter dashboards, built reusable widget, custom table, and visualization components
+                    with Storybook, sustaining sub-800ms p95 render times across 1K+ daily user sessions.
+                  </li>
+                  <li>
+                    Integrated Grafana-style visualization dashboards (charts, time-series widgets, drill-down tables)
+                    and connected them to backend metrics APIs, enabling internal stakeholders to monitor pipeline
+                    performance and AI inference health in real time.
+                  </li>
+                  <li>
+                    Led major frontend POCs and technical spikes, evaluating Redux-Saga vs. Redux Toolkit for async flow
+                    control, mocking strategies (Mirage JS) for offline UI development, and BDD test scaffolding with
+                    Cucumber + Jest, driving architectural decisions across 3+ developer team.
+                  </li>
+                  <li>
+                    Collaborated within Agile/Scrum framework with backend leads, architects, POs, Scrum Master, and
+                    tester, refining requirements into technical features and user stories, owning PRs, and managing
+                    technical debt (performance, UX, NFRs, accessibility).
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <strong>Resilience Inc</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer (Frontend / Full-Stack)</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Built core platform UI in React, TypeScript, and Redux, reduced page load time by 30% through code
+                    splitting, Webpack bundle optimization, lazy loading, and memoization, scaling to 500K+ monthly user
+                    requests.
+                  </li>
+                  <li>
+                    Developed reusable component library (dashboards, widgets, custom tables, form controls) with
+                    Storybook documentation, accelerating feature velocity across product teams and standardizing UX
+                    patterns.
+                  </li>
+                  <li>
+                    Implemented Jest + React Testing Library coverage and BDD tests for critical user flows, integrated
+                    into GitLab CI/CD pipelines on AWS, reducing production defects 45% through earlier detection.
+                  </li>
+                  <li>
+                    Worked with REST APIs (Swagger-documented, tested via Postman) and Mirage JS mock servers to enable
+                    parallel frontend/backend development, collaborated with backend leads, PO, and architects in Scrum
+                    framework.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <strong>Tata Steel</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer / IT Project Manager</h3>
+                <ul>
+                  <li>
+                    Delivered enterprise web applications using Angular, React, Node.js, and Java microservices on AWS
+                    and Azure, designed responsive UI for 40K+ users with 99.99% uptime and 40% faster API response
+                    times.
+                  </li>
+                  <li>
+                    Led 12-person engineering team through full Agile/Scrum SDLC, refined requirements, ran sprint
+                    ceremonies, drove code reviews, and established CI/CD on Git + Jenkins, cutting production incidents
+                    50%.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Selected projects</p>
+            <h2>Interactive products, dashboards, systems, and source links</h2>
+            <p>
+              Demo and source-code links are separated wherever a live demo exists.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card featured reveal">
+              <h3>TradeSentinel</h3>
+              <p>
+                React/TypeScript market dashboard with reusable widget components, custom tables, time-series charts,
+                stateful monitoring views, and practical decision support.
+              </p>
+              <div class="tags">
+                <span>React</span>
+                <span>Dashboard</span>
+                <span>Charts</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card featured reveal">
+              <h3>AskMyStore</h3>
+              <p>
+                Full-stack React + Python app with clean REST integration, component composition, retrieval-backed
+                responses, and customer-facing workflow design.
+              </p>
+              <div class="tags">
+                <span>React</span>
+                <span>FastAPI</span>
+                <span>Product UI</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>STRANGERS</h3>
+              <p>
+                Scalable social platform with front-end flows, REST integration, persistence, and full-stack product
+                paths.
+              </p>
+              <div class="tags">
+                <span>Full stack</span>
+                <span>REST</span>
+                <span>Product flows</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>LangChain Chat with Search</h3>
+              <p>
+                AI-assisted search workflow using LangChain patterns, external lookup, and response synthesis for
+                retrieval-backed product behavior.
+              </p>
+              <div class="tags">
+                <span>AI</span>
+                <span>Search</span>
+                <span>Python</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Real-Time Stock Market Analysis Pipeline</h3>
+              <p>
+                Streaming analytics pipeline ingesting market data with Python and PySpark, centered on reliable data
+                movement and signal generation.
+              </p>
+              <div class="tags">
+                <span>Python</span>
+                <span>Streaming</span>
+                <span>Data UI</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>
+                Performance-aware C/C++ feed handler focused on multicast networking, protocol parsing, event handling,
+                and low-latency constraints.
+              </p>
+              <div class="tags">
+                <span>C++</span>
+                <span>Networking</span>
+                <span>Performance</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>EXPOS Experimental Operating System</h3>
+              <p>
+                Operating-system project covering paging, scheduling, process management, system calls, and low-level
+                debugging discipline.
+              </p>
+              <div class="tags">
+                <span>OS</span>
+                <span>C</span>
+                <span>Systems</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Linux Character Device Driver</h3>
+              <p>
+                Kernel-level driver work with open/read/write/release/ioctl behavior and tight feedback between code,
+                logs, and system behavior.
+              </p>
+              <div class="tags">
+                <span>C</span>
+                <span>Kernel</span>
+                <span>Driver</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>16-Bit RISC Processor</h3>
+              <p>
+                Verilog processor with custom ISA, ALU, control unit, and simulation-oriented verification thinking.
+              </p>
+              <div class="tags">
+                <span>Verilog</span>
+                <span>RISC</span>
+                <span>Hardware</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Pitch Perfect</h3>
+              <p>
+                iOS audio app for recording and transforming voice playback, showing mobile interaction, state, and
+                user-flow implementation.
+              </p>
+              <div class="tags">
+                <span>iOS</span>
+                <span>Audio</span>
+                <span>Mobile</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section research-section">
+        <div class="section-inner research-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Publication</p>
+            <h2>Feature engineering instincts applied to interface systems</h2>
+            <p>
+              The IEEE paper compared recommendation approaches through feature engineering and improved error
+              functions. That same measurement habit carries into front-end work: isolate the variable, compare behavior,
+              and improve the user-facing outcome.
+            </p>
+          </div>
+          <div class="research-card reveal">
+            <h3>A Comparative Study of Movie Recommendation Systems</h3>
+            <p>
+              Research on collaborative, content-based, and hybrid recommendation models with source code and certificate
+              linked separately.
+            </p>
+            <div class="project-links">
+              <a class="project-link paper" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a class="project-link source" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source code</a>
+              <a class="project-link certificate" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Dev Kumar</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
